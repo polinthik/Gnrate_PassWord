@@ -90,6 +90,19 @@ body {
     margin: 16px 0 32px 0;
     background: linear-gradient(90deg, rgba(0,255,255,0.1), transparent);
 }
+.neon-title {
+    font-size: 72px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #e0ffe0; /* почти белый с зелёным оттенком — чёткий и читаемый */
+    text-shadow: 
+        0 0 2px #00ff41,
+        0 0 6px #00ff41,
+        0 0 12px #00ff41,
+        0 0 24px #00ff4180;
+    letter-spacing: 4px;
+    animation: glitchSkew 3s infinite alternate;
+}
 .blink { animation: blink 1.2s step-start infinite; }
 @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
 .card-grid {
